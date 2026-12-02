@@ -1,2 +1,3 @@
-com\beautyrouse\JakartaRestConfiguration.class
-com\beautyrouse\resources\JakartaEE10Resource.class
+com\beautyrouse\model\Categoria.class
+com\beautyrouse\PruebaHibernate.class
+com\beautyrouse\util\HibernateUtil.class
