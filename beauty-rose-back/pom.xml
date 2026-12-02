@@ -19,6 +19,25 @@
             <version>${jakartaee}</version>
             <scope>provided</scope>
         </dependency>
+        
+        <!--hibernate-core es Hibernate: convierte tus clases Java en tablas y filas, y evita que escribas SQL a mano.-->
+        <dependency>
+            <groupId>org.hibernate.orm</groupId>
+            <artifactId>hibernate-core</artifactId>
+            <version>6.6.4.Final</version>
+        </dependency>
+        <!--mysql-connector-j es el driver. Hibernate sabe qué guardar, pero el driver es lo que habla con MySQL.-->
+        <dependency>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
+            <version>8.4.0</version>
+        </dependency>
+        <!--jstl nos dará las etiquetas <c:forEach> y <c:if> para los JSP más adelante.--> 
+        <dependency>
+            <groupId>org.glassfish.web</groupId>
+            <artifactId>jakarta.servlet.jsp.jstl</artifactId>
+            <version>3.0.1</version>
+        </dependency>
     </dependencies>
     
     <build>
