@@ -1,5 +1,7 @@
-com\beautyrouse\model\Categoria.class
-com\beautyrouse\model\Producto.class
 com\beautyrouse\PruebaHibernate.class
 com\beautyrouse\model\Cliente.class
+com\beautyrouse\model\Categoria.class
+com\beautyrouse\model\Producto.class
+com\beautyrouse\model\DetallePedido.class
+com\beautyrouse\model\Pedido.class
 com\beautyrouse\util\HibernateUtil.class

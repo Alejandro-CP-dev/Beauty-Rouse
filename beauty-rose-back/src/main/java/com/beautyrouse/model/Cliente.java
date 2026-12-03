@@ -9,10 +9,7 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
-import jakarta.persistence.JoinColumn;
-import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
-import java.math.BigDecimal;
 
 /**
  *
@@ -30,14 +27,14 @@ public class Cliente {
     @Column(name = "nombre", nullable = false, length = 120)
     private String nombre;
 
-    @Column(name = "email", nullable = false, unique = true, length = 500)
+    @Column(name = "email", nullable = false, unique = true, length = 120)
     private String email;
 
     @Column(name = "password", nullable = false, length = 64)
     private String password;
 
     @Column(name = "telefono", length = 20)
-    private int telefono;
+    private String telefono;
 
     @Column(name = "direccion", length = 200)
     private String direccion;
@@ -77,11 +74,11 @@ public class Cliente {
         this.password = password;
     }
 
-    public int getTelefono() {
+    public String getTelefono() {
         return telefono;
     }
 
-    public void setTelefono(int telefono) {
+    public void setTelefono(String telefono) {
         this.telefono = telefono;
     }
 
