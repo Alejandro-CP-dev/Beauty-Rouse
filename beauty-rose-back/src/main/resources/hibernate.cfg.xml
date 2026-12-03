@@ -15,5 +15,9 @@
 
         <!-- Aquí iremos agregando una línea <mapping class="..."/> por cada entidad -->
         <mapping class="com.beautyrouse.model.Categoria"/>
+        <mapping class="com.beautyrouse.model.Producto"/>
+        <mapping class="com.beautyrouse.model.Cliente"/>
+        <mapping class="com.beautyrouse.model.Pedido"/>
+        <mapping class="com.beautyrouse.model.DetallePedido"/>
     </session-factory>
 </hibernate-configuration>
