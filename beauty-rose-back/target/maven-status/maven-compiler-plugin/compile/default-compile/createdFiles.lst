@@ -2,7 +2,9 @@ com\beautyrouse\model\Producto.class
 com\beautyrouse\dao\ProductoDAO.class
 com\beautyrouse\util\HibernateUtil.class
 com\beautyrouse\dao\CategoriaDAO.class
+com\beautyrouse\servlet\ProductoServlet.class
 com\beautyrouse\dao\PedidoDAO.class
+com\beautyrouse\servlet\CategoriaServlet.class
 com\beautyrouse\PruebaHibernate.class
 com\beautyrouse\dto\ItemCarrito.class
 com\beautyrouse\model\Cliente.class
