@@ -4,17 +4,24 @@
  */
 package com.beautyrouse.dao;
 
-import com.beautyrouse.model.Categoria;
+import com.beautyrouse.dto.ItemCarrito;
+import com.beautyrouse.model.Cliente;
+import com.beautyrouse.model.Pedido;
 import com.beautyrouse.model.Producto;
 import com.beautyrouse.util.HibernateUtil;
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
 import java.util.List;
 import org.hibernate.Session;
+import org.hibernate.Transaction;
 
 /**
  *
- * @author Usuario
+ * @author Jhon
  */
 public class ProductoDAO {
+
+    
 
     public List<Producto> listar() {
         try (Session session = HibernateUtil.getSessionFactory().openSession()) {

@@ -1,7 +1,12 @@
+com\beautyrouse\model\Producto.class
+com\beautyrouse\dao\ProductoDAO.class
+com\beautyrouse\util\HibernateUtil.class
+com\beautyrouse\dao\CategoriaDAO.class
+com\beautyrouse\dao\PedidoDAO.class
 com\beautyrouse\PruebaHibernate.class
+com\beautyrouse\dto\ItemCarrito.class
 com\beautyrouse\model\Cliente.class
 com\beautyrouse\model\Categoria.class
-com\beautyrouse\model\Producto.class
 com\beautyrouse\model\DetallePedido.class
 com\beautyrouse\model\Pedido.class
-com\beautyrouse\util\HibernateUtil.class
+com\beautyrouse\dao\ClienteDAO.class
