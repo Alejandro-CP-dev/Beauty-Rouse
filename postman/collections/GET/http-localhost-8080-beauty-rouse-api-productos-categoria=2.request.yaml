@@ -1,0 +1,7 @@
+$kind: http-request
+name: http://localhost:8080/beauty-rouse/api/productos?categoria=2
+url: http://localhost:8080/beauty-rouse/api/productos?categoria=2
+method: GET
+queryParams:
+  categoria: "2"
+order: 3000
